@@ -27,9 +27,30 @@
 4. Updated the system with dnf
 
 ## 📸 Proof
+
+<details>
+<summary>🖥️ System info – whoami, date, os-release</summary>
+
 ![System info](system-info.png)
+</details>
+
+<details>
+<summary>🏷️ Hostname – set and check with hostnamectl</summary>
+
+![Hostname](hostnamectl.png)
+</details>
+
+<details>
+<summary>🌐 Network check – ip a and ping</summary>
+
 ![Network check](network-check.png)
+</details>
+
+<details>
+<summary>📦 System update – sudo dnf update</summary>
+
 ![System update](dnf-update.png)
+</details>
 
 ## ⚠️ Problems I hit and how I fixed them
 - **Problem:** Running `dnf update -y` gave:
