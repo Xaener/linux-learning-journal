@@ -1,0 +1,41 @@
+# Day 01 – Lab Setup: AlmaLinux VM and Networking
+
+📅 **Date:** 2026-12-11
+📚 **Course section:** Getting started (lab setup)
+
+## 🧠 What I learned
+- AlmaLinux is a free Linux distribution built to match Red Hat Enterprise Linux (RHEL), so skills carry over to RHCSA
+- VMware NAT networking gives the VM internet through my PC while keeping it isolated from my real network
+- On RHEL-based systems, software is installed and updated with `dnf`
+
+## 💻 Commands I practised
+
+| Command | What it does |
+|---------|--------------|
+| `date` | Shows the current date and time |
+| `whoami` | Shows which user I'm logged in as |
+| `cat /etc/os-release` | Shows which Linux distribution and version is installed |
+| `hostnamectl` | Shows the hostname and system details |
+| `ip a` | Shows network interfaces and their IP addresses |
+| `ping -c 4 google.com` | Tests internet access by sending 4 packets |
+| `sudo dnf update -y` | Updates all installed packages |
+
+## 🧪 Lab: what I did
+1. Created a new VM in VMware Workstation Pro with NAT networking
+2. Installed AlmaLinux and turned on the network adapter during install
+3. Checked the system details and network connection
+4. Updated the system with dnf
+
+## 📸 Proof
+![System info](system-info.png)
+![Network check](network-check.png)
+![System update](dnf-update.png)
+
+## ⚠️ Problems I hit and how I fixed them
+- dnf update -y : Error This command has to be run with superuser privileges (under the root user on most systems).
+  
+- Fix: sudo dnf update -y
+
+## ✅ Key takeaway
+Before learning anything else, make sure the lab VM has a working network
+connection and is fully updated.
