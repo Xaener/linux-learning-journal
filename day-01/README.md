@@ -32,9 +32,12 @@
 ![System update](dnf-update.png)
 
 ## ⚠️ Problems I hit and how I fixed them
-- dnf update -y : Error This command has to be run with superuser privileges (under the root user on most systems).
-  
-- Fix: sudo dnf update -y
+- **Problem:** Running `dnf update -y` gave:
+  `Error: This command has to be run with superuser privileges`
+- **Why:** Installing or updating software changes the whole system, so Linux
+  only allows it for the root (admin) user.
+- **Fix:** Ran it with `sudo`, which runs a single command with admin rights:
+  `sudo dnf update -y`
 
 ## ✅ Key takeaway
 Before learning anything else, make sure the lab VM has a working network
