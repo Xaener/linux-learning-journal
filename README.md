@@ -19,6 +19,7 @@ All notes and labs here are written and done by me.
 | Day | Date | Topic | Notes |
 |-----|------|-------|-------|
 | 01 | 2026-12-11 | Lab setup: AlmaLinux VM and networking | [Day 1](day-01/) |
+| 02 | 2026-12-12 | Root, passwords and the Linux file system | [Day 2](day-02/) |
 
 ## 🎯 Goals
 - [ ] Finish the Linux course
